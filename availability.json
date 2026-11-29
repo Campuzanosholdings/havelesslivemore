@@ -1,13 +1,9 @@
 {
-  "generatedAt": "2026-11-28T23:33:04.948Z",
+  "generatedAt": "2026-11-29T06:59:29.307Z",
   "properties": {
     "sol-naciente": {
       "name": "Casa del Sol Naciente",
       "busy": [
-        {
-          "start": "2026-11-23",
-          "end": "2026-11-27"
-        },
         {
           "start": "2026-12-02",
           "end": "2026-12-05"
