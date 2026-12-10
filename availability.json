@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:31:53.896Z",
+  "generatedAt": "2026-12-10T09:21:33.204Z",
   "properties": {
     "sol-naciente": {
       "name": "Casa del Sol Naciente",
@@ -45,6 +45,10 @@
     "luna-cresciente": {
       "name": "Casa de Luna Cresciente",
       "busy": [
+        {
+          "start": "2026-12-17",
+          "end": "2026-12-22"
+        },
         {
           "start": "2026-12-23",
           "end": "2026-12-28"
