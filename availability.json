@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:28:19.488Z",
+  "generatedAt": "2026-12-22T06:25:32.843Z",
   "properties": {
     "sol-naciente": {
       "name": "Casa del Sol Naciente",
@@ -46,7 +46,7 @@
       "name": "Casa de Luna Cresciente",
       "busy": [
         {
-          "start": "2026-12-19",
+          "start": "2026-12-20",
           "end": "2026-12-22"
         },
         {
@@ -95,7 +95,7 @@
       "name": "Miami Oasis with Pool",
       "busy": [
         {
-          "start": "2026-12-19",
+          "start": "2026-12-20",
           "end": "2027-03-28"
         }
       ]
