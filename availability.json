@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:59:20.643Z",
+  "generatedAt": "2026-12-30T23:54:45.264Z",
   "properties": {
     "sol-naciente": {
       "name": "Casa del Sol Naciente",
@@ -47,6 +47,10 @@
         {
           "start": "2027-07-24",
           "end": "2027-08-07"
+        },
+        {
+          "start": "2027-12-29",
+          "end": "2028-01-02"
         }
       ]
     },
