@@ -3,7 +3,7 @@
 // if there's no signal, show the last saved copy.
 // Images, icons and fonts: use the saved copy for speed.
 // To force every phone to refresh everything, change the version number below.
-const VERSION = 'hllm-v2';
+const VERSION = 'hllm-v3';
 const CORE = ['/', '/index.html', '/contact.html', '/guide.html', '/manifest.json', '/icon-192.png', '/icon-512.png'];
 
 self.addEventListener('install', (e) => {

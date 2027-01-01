@@ -13,30 +13,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Availability | Have Less, Live More</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#14282F; --sand:#F1E9D8; --clay:#B5563A;
-    --seafoam:#6E9C8F; --gold:#C79A46; --paper:#FBF8F2;
+    --navy:#213E4A; --sand:#F1E9D8; --clay:#345B6B;
+    --seafoam:#747B60; --gold:#C79A46; --paper:#F7F4EE;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{background:var(--paper);color:var(--navy);font-family:'Inter',sans-serif;}
+  body{background:var(--paper);color:var(--navy);font-family:'Montserrat',sans-serif;}
   .wrap{max-width:900px;margin:0 auto;padding:28px 24px 60px;}
 
   header{padding:20px 0 8px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
   a.back{font-size:.85rem;color:var(--clay);text-decoration:none;}
   a.back:hover{text-decoration:underline;}
-  .brand{font-family:'Fraunces',serif;font-weight:600;font-size:1.4rem;}
+  .brand{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.4rem;}
   .brand em{font-style:italic;color:var(--clay);}
 
   .hero{padding:30px 0 8px;}
   .eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;color:var(--seafoam);font-weight:600;}
-  h1{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(1.8rem,4vw,2.6rem);margin:10px 0 14px;}
+  h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.8rem,4vw,2.6rem);margin:10px 0 14px;}
   p.sub{color:#5c6b66;max-width:560px;font-size:.98rem;line-height:1.5;margin-bottom:24px;}
 
   select{
     padding:12px 16px;border:1px solid #d9cba8;border-radius:8px;
-    font-family:'Inter',sans-serif;font-size:.95rem;color:var(--navy);background:#fff;
+    font-family:'Montserrat',sans-serif;font-size:.95rem;color:var(--navy);background:#fff;
     margin-bottom:28px;width:100%;max-width:420px;
   }
 
@@ -46,7 +46,7 @@
     cursor:pointer;font-size:.9rem;color:var(--navy);
   }
   .cal-header button:hover{background:#fff;}
-  .cal-header h2{font-family:'Fraunces',serif;font-weight:500;font-size:1.3rem;}
+  .cal-header h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.3rem;}
 
   .cal-grid{
     display:grid;grid-template-columns:repeat(7,1fr);gap:6px;
@@ -80,13 +80,13 @@
   .inline-inquiry{
     margin-top:40px;padding:28px;background:#fff;border:1px solid #e6dac0;border-radius:14px;
   }
-  .inline-inquiry h3{font-family:'Fraunces',serif;font-weight:500;font-size:1.3rem;margin-bottom:6px;}
+  .inline-inquiry h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.3rem;margin-bottom:6px;}
   .inline-inquiry p.sub2{color:#5c6b66;font-size:.88rem;margin-bottom:20px;}
   .field-row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;}
   .inline-inquiry label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:#5c6b66;display:block;margin-bottom:5px;}
   .inline-inquiry input,.inline-inquiry textarea{
     width:100%;padding:10px 12px;border:1px solid #d9cba8;border-radius:8px;
-    font-family:'Inter',sans-serif;font-size:.92rem;color:var(--navy);background:var(--paper);
+    font-family:'Montserrat',sans-serif;font-size:.92rem;color:var(--navy);background:var(--paper);
   }
   .inline-inquiry textarea{resize:vertical;min-height:70px;}
   .submit-btn2{
@@ -99,16 +99,16 @@
   footer{padding:40px 0 20px;text-align:center;font-size:.8rem;color:#8a978f;}
 
   /* ---- highlighted Guest Guide link ---- */
-  a.nav-guide{display:inline-flex;align-items:center;gap:7px;padding:7px 14px 7px 11px !important;border:1px solid #14282F !important;border-radius:20px;background:#fff;color:#14282F !important;font-size:.84rem;font-weight:500;opacity:1 !important;white-space:nowrap;text-decoration:none;transition:background .2s ease,color .2s ease;}
-  a.nav-guide:hover{background:#14282F;color:#FBF8F2 !important;}
+  a.nav-guide{display:inline-flex;align-items:center;gap:7px;padding:7px 14px 7px 11px !important;border:1px solid #213E4A !important;border-radius:20px;background:#fff;color:#213E4A !important;font-size:.84rem;font-weight:500;opacity:1 !important;white-space:nowrap;text-decoration:none;transition:background .2s ease,color .2s ease;}
+  a.nav-guide:hover{background:#213E4A;color:#F7F4EE !important;}
   a.nav-guide svg{flex-shrink:0;display:block;}
 </style>
-</head>
+<style>@media(max-width:800px){header{position:static!important}select{max-width:100%}body{overflow-x:clip}}</style></head>
 <body>
 <div class="wrap">
   <header>
     <a class="back" href="index.html">← Have Less, Live More</a>
-    <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;"><a class="nav-guide" href="guide.html"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19"><path d="M5 15a7 7 0 0 1 14 0z" fill="#C79A46"/><path d="M3 18.5q2.25-1.5 4.5 0t4.5 0t4.5 0t4.5 0" stroke="#B5563A" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg><span>Guest Guide</span></a><div class="brand">Have Less, <em>Live More</em></div></div>
+    <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;"><a class="nav-guide" href="guide.html"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19"><path d="M5 15a7 7 0 0 1 14 0z" fill="#C79A46"/><path d="M3 18.5q2.25-1.5 4.5 0t4.5 0t4.5 0t4.5 0" stroke="#345B6B" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg><span>Guest Guide</span></a><div class="brand">Have Less, <em>Live More</em></div></div>
   </header>
 
   <section class="hero">
@@ -119,8 +119,8 @@
 
   <select id="property-select">
     <option value="sol-naciente">Casa del Sol Naciente — Ponte Vedra, FL</option>
-    <option value="luna-cresciente">Casa de Luna Cresciente — St. Augustine, FL</option>
-    <option value="miami-oasis">Casa del Encanto — Cutler Bay, FL</option>
+    <option value="luna-cresciente">Casa de Luna Creciente — St. Augustine, FL</option>
+    <option value="miami-oasis">Casa Cardinal — Cutler Bay, FL</option>
     <option value="copacabana-apt">Apartment on the Beach Block — Copacabana, Rio</option>
     <option value="copacabana-studio">Studio on the Beach Block — Copacabana, Rio</option>
   </select>
@@ -280,7 +280,7 @@ async function handleInlineSubmit(e) {
     btn.disabled = false;
     btn.textContent = 'Send Request →';
     confirmMsg.style.display = 'block';
-    confirmMsg.style.color = '#B5563A';
+    confirmMsg.style.color = '#345B6B';
     confirmMsg.textContent = 'Something went wrong — please try again, or email hello@havelesslivemore.com directly.';
   }
 

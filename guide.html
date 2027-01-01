@@ -12,7 +12,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#FBF8F2">
+<meta name="theme-color" content="#F7F4EE">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -21,20 +21,20 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Guest Guide — Have Less, Live More</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#14282F; --sand:#F1E9D8; --sand-deep:#E6DAC0; --clay:#B5563A;
-    --seafoam:#6E9C8F; --gold:#C79A46; --ink:#1B2B27; --paper:#FBF8F2;
+    --navy:#213E4A; --sand:#F1E9D8; --sand-deep:#E6DAC0; --clay:#345B6B;
+    --seafoam:#747B60; --gold:#C79A46; --ink:#1B2B27; --paper:#F7F4EE;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px));}
+  body{background:var(--paper);color:var(--ink);font-family:'Montserrat',sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px));}
   a{color:inherit;text-decoration:none;}
   button{font:inherit;color:inherit;}
 
   header{position:sticky;top:0;z-index:50;background:rgba(251,248,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(20,40,47,.08);padding-top:env(safe-area-inset-top,0px);}
   .bar{max-width:760px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;}
-  .brand{font-family:'Fraunces',serif;font-weight:600;font-size:1.3rem;white-space:nowrap;}
+  .brand{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.3rem;white-space:nowrap;}
   .brand em{font-style:italic;color:var(--clay);}
   .lang-switch{display:inline-flex;border:1px solid rgba(20,40,47,.2);border-radius:20px;overflow:hidden;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;}
   .lang-switch button{background:transparent;border:0;padding:6px 11px;cursor:pointer;}
@@ -48,11 +48,11 @@
   main{max-width:760px;margin:0 auto;padding:22px 20px 40px;}
   .hero{background:var(--navy);color:var(--sand);border-radius:16px;padding:24px 22px;margin-bottom:22px;position:relative;overflow:hidden;}
   .hero .where{font-family:'IBM Plex Mono',monospace;font-size:.74rem;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);}
-  .hero h1{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(1.7rem,6vw,2.3rem);line-height:1.1;margin:8px 0 6px;}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.7rem,6vw,2.3rem);line-height:1.1;margin:8px 0 6px;}
   .hero p{font-size:.92rem;color:#d8e2dd;max-width:44ch;}
   .hero svg{position:absolute;right:-20px;bottom:-24px;width:160px;opacity:.14;}
 
-  h2.sec{font-family:'Fraunces',serif;font-weight:500;font-size:1.35rem;margin:26px 0 12px;}
+  h2.sec{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.35rem;margin:26px 0 12px;}
   h2.sec:first-child{margin-top:0;}
   .intro{font-size:.9rem;color:#4d5c57;margin:-4px 0 14px;}
 
@@ -63,7 +63,7 @@
   .fact .v{font-size:.92rem;}
 
   .card{background:#fff;border:1px solid var(--sand-deep);border-radius:14px;padding:16px 18px;margin-bottom:10px;display:block;}
-  .card h3{font-family:'Fraunces',serif;font-weight:500;font-size:1.08rem;margin-bottom:3px;}
+  .card h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.08rem;margin-bottom:3px;}
   .card p{font-size:.88rem;color:#4c5854;}
   .card .meta{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--seafoam);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px;}
   .card.link{position:relative;padding-right:44px;}
@@ -88,7 +88,7 @@
   .foot{text-align:center;font-size:.78rem;color:#7c8a85;margin-top:34px;}
   .foot a{text-decoration:underline;}
 </style>
-</head>
+<style>@media(max-width:800px){header{position:static!important}select{max-width:100%}body{overflow-x:clip}}</style></head>
 <body>
 
 <header>
@@ -218,9 +218,9 @@ var P = [
   delivery:FL_DELIVERY, emerg:US_HELP, pharmacy:'pharmacy near St. Augustine Beach FL', grocery:'supermarket near St. Augustine Beach FL', hospital:'hospital emergency room St. Augustine FL'
  },
  {
-  id:'encanto', name:'Casa del Encanto', short:'Encanto',
+  id:'encanto', name:'Casa Cardinal', short:'Cardinal',
   where:['Cutler Bay, FL · Near Biscayne Bay','Cutler Bay, FL · Cerca de Biscayne Bay','Cutler Bay, FL · Perto de Biscayne Bay'],
-  tag:['Our family home — heated saltwater pool, tiki hut and cafecito. Find your encanto.','Nuestra casa familiar — piscina climatizada de agua salada, tiki hut y cafecito. Encuentra tu encanto.','Nossa casa de família — piscina aquecida de água salgada, quiosque tiki e cafezinho. Encontre seu encanto.'],
+  tag:['Our family home — heated saltwater pool, tiki hut and cafecito.','Nuestra casa familiar — piscina climatizada de agua salada, tiki hut y cafecito.','Nossa casa de família — piscina aquecida de água salgada, quiosque tiki e cafezinho.'],
   facts:[
    [['Guests','Huéspedes','Hóspedes'], ['Up to 7 overnight','Hasta 7 para dormir','Até 7 pernoitando']],
    [['Parking','Parqueo','Estacionamento'], ['In the driveway','En la entrada de la casa','Na entrada da garagem']],
@@ -239,7 +239,7 @@ var P = [
    ['The piano and hand-painted artwork are irreplaceable family pieces — please look, don\'t touch.','El piano y los cuadros pintados a mano son piezas familiares irremplazables — mirar sin tocar.','O piano e os quadros pintados à mão são peças de família insubstituíveis — olhe sem tocar.'],
    ['Hurricane season: if authorities order an evacuation, it is mandatory.','Temporada de huracanes: si las autoridades ordenan evacuar, es obligatorio.','Temporada de furacões: se as autoridades ordenarem evacuação, ela é obrigatória.']
   ],
-  book:'casa-del-encanto-welcome-book.pdf',
+  book:'casa-cardinal-welcome-book.pdf',
   todo:[
    { t:'Black Point Park & Marina', m:['Water','Agua','Mar'], d:['Waterfront walks, boat ramps and sunsets over Biscayne Bay, minutes away.','Paseos junto al agua, rampas de botes y atardeceres sobre Biscayne Bay, a minutos.','Passeios à beira-mar, rampas de barco e pôr do sol em Biscayne Bay, a poucos minutos.'], q:'Black Point Park and Marina Cutler Bay' },
    { t:'Biscayne National Park', m:['Nature','Naturaleza','Natureza'], d:['Mostly underwater park — paddling, boat tours and snorkeling.','Parque casi todo bajo el agua — kayak, paseos en bote y snorkel.','Parque quase todo submerso — caiaque, passeios de barco e snorkel.'], q:'Dante Fascell Visitor Center Biscayne National Park' },
@@ -317,7 +317,7 @@ var ICONS = {
   deliver:'<svg viewBox="0 0 24 24"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>',
   help:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16.5v.5"/></svg>'
 };
-var SUN = '<svg viewBox="0 0 100 70"><path d="M20 45a30 30 0 0 1 60 0z" fill="#C79A46"/><path d="M5 55q12-7 22 0t22 0t22 0t22 0" stroke="#B5563A" stroke-width="4" fill="none"/><path d="M5 65q12-7 22 0t22 0t22 0t22 0" stroke="#6E9C8F" stroke-width="4" fill="none"/></svg>';
+var SUN = '<svg viewBox="0 0 100 70"><path d="M20 45a30 30 0 0 1 60 0z" fill="#C79A46"/><path d="M5 55q12-7 22 0t22 0t22 0t22 0" stroke="#345B6B" stroke-width="4" fill="none"/><path d="M5 65q12-7 22 0t22 0t22 0t22 0" stroke="#747B60" stroke-width="4" fill="none"/></svg>';
 
 function linkCard(title, meta, desc, url){
   var ext = /^https?:/.test(url);

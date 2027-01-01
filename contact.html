@@ -12,7 +12,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#FBF8F2">
+<meta name="theme-color" content="#F7F4EE">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -22,22 +22,22 @@
 <title>Contact Us — Have Less, Live More</title>
 <meta name="description" content="Contact Have Less, Live More. Office: 18495 S Dixie Hwy, Suite 289, Cutler Bay, FL 33157. Email hello@havelesslivemore.com or Campuzanosholdings@gmail.com.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#14282F; --sand:#F1E9D8; --sand-deep:#E6DAC0; --clay:#B5563A;
-    --seafoam:#6E9C8F; --gold:#C79A46; --ink:#1B2B27; --paper:#FBF8F2;
+    --navy:#213E4A; --sand:#F1E9D8; --sand-deep:#E6DAC0; --clay:#345B6B;
+    --seafoam:#747B60; --gold:#C79A46; --ink:#1B2B27; --paper:#F7F4EE;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
   html{scroll-behavior:smooth;}
-  body{background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;}
+  body{background:var(--paper);color:var(--ink);font-family:'Montserrat',sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;}
   a{color:inherit;text-decoration:none;}
   .mono{font-family:'IBM Plex Mono',monospace;letter-spacing:.02em;}
 
   /* ---- nav (same as home page) ---- */
   header{position:sticky;top:0;z-index:50;background:rgba(251,248,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(20,40,47,.08);}
   nav{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;max-width:1180px;margin:0 auto;gap:24px;flex-wrap:wrap;}
-  .brand{font-family:'Fraunces',serif;font-weight:600;font-size:1.6rem;letter-spacing:.01em;white-space:nowrap;}
+  .brand{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.6rem;letter-spacing:.01em;white-space:nowrap;}
   .brand em{font-style:italic;color:var(--clay);}
   .navlinks{display:flex;gap:28px;font-size:.85rem;flex-wrap:wrap;align-items:center;}
   .navlinks a{padding:6px 0;border-bottom:1px solid transparent;transition:border-color .2s ease;}
@@ -56,7 +56,7 @@
   /* ---- hero ---- */
   .hero{padding:88px 28px 56px;max-width:1180px;margin:0 auto;}
   .eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;color:var(--seafoam);margin-bottom:22px;display:block;}
-  .hero h1{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(2.3rem,5.4vw,4.2rem);line-height:1.05;letter-spacing:-.01em;max-width:17ch;}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.3rem,5.4vw,4.2rem);line-height:1.05;letter-spacing:-.01em;max-width:17ch;}
   .hero h1 em{font-style:italic;font-weight:400;color:var(--clay);}
   .hero p{margin-top:24px;max-width:50ch;font-size:1.06rem;color:#3c4d48;}
 
@@ -71,24 +71,24 @@
   .info-list{display:flex;flex-direction:column;gap:18px;}
   .info{background:var(--paper);border:1px solid rgba(20,40,47,.08);padding:24px 24px 22px;border-radius:2px;}
   .info .tag{font-size:.74rem;text-transform:uppercase;letter-spacing:.14em;color:var(--clay);display:block;margin-bottom:10px;}
-  .info h3{font-family:'Fraunces',serif;font-weight:500;font-size:1.25rem;margin-bottom:6px;}
+  .info h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.25rem;margin-bottom:6px;}
   .info address{font-style:normal;font-size:1rem;line-height:1.55;color:#2e3e39;}
   .info p{font-size:.92rem;color:#41504b;}
   .info .link{color:var(--clay);text-decoration:underline;text-underline-offset:3px;font-weight:500;}
   .info .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;}
   .hosts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:4px;}
   .hosts div{border-left:1px solid rgba(20,40,47,.15);padding-left:12px;}
-  .hosts strong{font-family:'Fraunces',serif;font-weight:500;font-size:1.05rem;display:block;}
+  .hosts strong{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.05rem;display:block;}
   .hosts span{font-size:.82rem;color:#5c6b66;}
 
   .form-card{background:var(--paper);border:1px solid rgba(20,40,47,.08);padding:34px 30px;border-radius:2px;}
-  .form-card h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(1.6rem,3vw,2rem);margin-bottom:8px;}
+  .form-card h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.6rem,3vw,2rem);margin-bottom:8px;}
   .form-card > p{color:#4d5c57;font-size:.95rem;margin-bottom:24px;}
   form{display:flex;flex-direction:column;gap:14px;}
   label{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:#5c6b66;margin-bottom:6px;display:block;}
   .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
   @media(max-width:600px){.field-row{grid-template-columns:1fr;}}
-  input,select,textarea{width:100%;padding:12px 14px;border:1px solid rgba(20,40,47,.2);background:var(--paper);font-family:'Inter',sans-serif;font-size:.94rem;border-radius:2px;color:var(--ink);}
+  input,select,textarea{width:100%;padding:12px 14px;border:1px solid rgba(20,40,47,.2);background:var(--paper);font-family:'Montserrat',sans-serif;font-size:.94rem;border-radius:2px;color:var(--ink);}
   textarea{resize:vertical;min-height:130px;}
   .submit-btn{margin-top:8px;padding:14px 20px;background:var(--navy);color:var(--sand);border:none;font-size:.9rem;letter-spacing:.03em;cursor:pointer;border-radius:2px;}
   .submit-btn:hover{background:#1c343c;}
@@ -96,13 +96,13 @@
   .form-note{font-size:.82rem;padding:10px 12px;border-radius:2px;background:#f6e2da;color:#8a3b1f;border:1px solid #e0b39f;display:none;}
   .confirm-block{text-align:center;padding:30px 10px;}
   .confirm-eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--seafoam);margin-bottom:10px;}
-  .confirm-block h3{font-family:'Fraunces',serif;font-weight:500;font-size:1.5rem;margin-bottom:12px;}
+  .confirm-block h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.5rem;margin-bottom:12px;}
   .confirm-block p{color:#4d5c57;font-size:.95rem;}
 
   /* ---- map ---- */
   .map-wrap{max-width:1180px;margin:0 auto;padding:70px 28px 90px;}
   .map-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px;margin-bottom:22px;}
-  .map-head h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(1.6rem,3.4vw,2.2rem);}
+  .map-head h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.6rem,3.4vw,2.2rem);}
   .map-frame{width:100%;height:420px;border:0;border-radius:2px;display:block;filter:saturate(.85);background:var(--sand-deep);}
 
   footer{padding:40px 28px;text-align:center;font-size:.8rem;color:#7c8a85;border-top:1px solid rgba(20,40,47,.08);line-height:1.8;}
@@ -117,19 +117,19 @@
   .app-banner.show{display:flex;}
   .app-banner img{width:46px;height:46px;border-radius:11px;flex-shrink:0;}
   .app-banner .ab-text{flex:1;font-size:.86rem;line-height:1.35;}
-  .app-banner .ab-text strong{font-family:'Fraunces',serif;font-weight:500;font-size:1rem;display:block;margin-bottom:2px;}
+  .app-banner .ab-text strong{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1rem;display:block;margin-bottom:2px;}
   .app-banner .ab-ios{display:none;}
   .app-banner.ios .ab-ios{display:inline;}
   .app-banner.ios .ab-android,.app-banner.ios .ab-install{display:none;}
-  .app-banner .ab-install{background:var(--gold);color:var(--navy);border:0;border-radius:20px;padding:9px 16px;font:500 .82rem 'Inter',sans-serif;cursor:pointer;white-space:nowrap;}
+  .app-banner .ab-install{background:var(--gold);color:var(--navy);border:0;border-radius:20px;padding:9px 16px;font:500 .82rem 'Montserrat',sans-serif;cursor:pointer;white-space:nowrap;}
   .app-banner .ab-close{background:transparent;border:0;color:var(--sand);font-size:1.3rem;line-height:1;cursor:pointer;padding:4px 6px;opacity:.7;}
 
   /* ---- highlighted Guest Guide link ---- */
-  a.nav-guide{display:inline-flex;align-items:center;gap:7px;padding:7px 14px 7px 11px !important;border:1px solid #14282F !important;border-radius:20px;background:#fff;color:#14282F !important;font-size:.84rem;font-weight:500;opacity:1 !important;white-space:nowrap;text-decoration:none;transition:background .2s ease,color .2s ease;}
-  a.nav-guide:hover{background:#14282F;color:#FBF8F2 !important;}
+  a.nav-guide{display:inline-flex;align-items:center;gap:7px;padding:7px 14px 7px 11px !important;border:1px solid #213E4A !important;border-radius:20px;background:#fff;color:#213E4A !important;font-size:.84rem;font-weight:500;opacity:1 !important;white-space:nowrap;text-decoration:none;transition:background .2s ease,color .2s ease;}
+  a.nav-guide:hover{background:#213E4A;color:#F7F4EE !important;}
   a.nav-guide svg{flex-shrink:0;display:block;}
 </style>
-</head>
+<style>@media(max-width:800px){header{position:static!important}select{max-width:100%}body{overflow-x:clip}}</style></head>
 <body>
 
 <header>
@@ -138,11 +138,11 @@
     <div class="lang-switch" role="group" aria-label="Language / Idioma"><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="es" lang="es">ES</button><button type="button" data-lang="pt" lang="pt">PT</button></div>
     <div class="navlinks">
       <a href="index.html#florida">Florida</a>
-      <a href="index.html#rio">Rio de Janeiro</a>
+      <a href="rio.html">Rio de Janeiro</a>
       <a href="availability.html">Availability</a>
       <a href="things-to-do.html">Things To Do</a>
       <a href="vlog.html">Vlog</a>
-      <a class="nav-guide" href="guide.html"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19"><path d="M5 15a7 7 0 0 1 14 0z" fill="#C79A46"/><path d="M3 18.5q2.25-1.5 4.5 0t4.5 0t4.5 0t4.5 0" stroke="#B5563A" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg><span>Guest Guide</span></a>
+      <a class="nav-guide" href="guide.html"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19"><path d="M5 15a7 7 0 0 1 14 0z" fill="#C79A46"/><path d="M3 18.5q2.25-1.5 4.5 0t4.5 0t4.5 0t4.5 0" stroke="#345B6B" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg><span>Guest Guide</span></a>
       <a href="shop.html">Have Less Store</a>
       <a class="current" href="contact.html">Contact Us</a>
       <a class="btn btn-primary" style="padding:9px 16px;" href="index.html#inquiry">Book Now →</a>
